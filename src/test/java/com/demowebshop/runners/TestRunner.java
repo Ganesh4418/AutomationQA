@@ -19,7 +19,7 @@ import io.cucumber.testng.CucumberOptions;
                 "json:target/cucumber-report.json"
         },
 
-        tags = "@FailureDemo",
+        //tags = "@tag",
 
         monochrome = true,
 
