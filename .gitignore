@@ -43,10 +43,3 @@ build/
 
 # IntelliJ local workspace state
 .idea/workspace.xml
-
-# Local build output and generated browser test reports
-/bin/
-/demo-evidence/
-
-# IntelliJ local workspace state
-.idea/workspace.xml
